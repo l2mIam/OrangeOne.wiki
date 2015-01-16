@@ -1,4 +1,4 @@
 Welcome to the OrangeOne wiki!
 
-Legand of Link: https://docs.google.com/document/d/113dbbZZg5cfvZhkoDXYx6EogCqBWfA7R8k3M6lY4C-k/edit
-
+Associated documents for this project are located in here:
+https://drive.google.com/folderview?id=0BzyUfEXt2ddTUE4wOG5mZ2xMejA&usp=sharing_eid
